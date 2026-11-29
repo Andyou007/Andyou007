@@ -29,36 +29,36 @@ TRPGプレイヤー(CoC7版中心)アンジュのプロフィールです。
 
 ## 準備済みシナリオ
 
-- コーヒー一杯分の恐怖 (https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html)
+- コーヒー一杯分の恐怖 [BOOTH](https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html)
 - ある夏の記憶
-- 愛は落ちてない (https://yesknow.booth.pm/items/3503974)
-- 赤い窓 (https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html)
-- 雨降り森の胡蝶蘭 (https://booth.pm/ja/items/2762320)
-- 暗夜に一灯 (https://booth.pm/ja/items/2466109)
-- 誰がロックを殺すのか (https://www.pixiv.net/novel/show.php?id=11186717)
-- ドロップアウトディスパイア (https://booth.pm/ja/items/1907819)
-- Ending (https://booth.pm/ja/items/3988537)
-- Holidayʼs Midnight (https://booth.pm/ja/items/4942032)
-- 豪華客船の奇蹟 (https://booth.pm/ja/items/2742178)
-- はじめましてをもう一度～大正古今奇譚～
-- 剝落する青の群れと (https://booth.pm/ja/items/5773359)
-- 地獄かもしれない (https://booth.pm/ja/items/3625436)
+- 愛は落ちてない [BOOTH](https://yesknow.booth.pm/items/3503974)
+- 赤い窓 [KADOKAWA](https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html)
+- 雨降り森の胡蝶蘭 [BOOTH](https://booth.pm/ja/items/2762320)
+- 暗夜に一灯 [BOOTH](https://booth.pm/ja/items/2466109)
+- 誰がロックを殺すのか [pixiv](https://www.pixiv.net/novel/show.php?id=11186717)
+- ドロップアウトディスパイア [BOOTH](https://booth.pm/ja/items/1907819)
+- Ending [BOOTH](https://booth.pm/ja/items/3988537)
+- Holidayʼs Midnight [BOOTH](https://booth.pm/ja/items/4942032)
+- 豪華客船の奇蹟 [BOOTH](https://booth.pm/ja/items/2742178)
+- はじめましてをもう一度～大正古今奇譚～ [BOOTH](https://booth.pm/ja/items/2858576)
+- 剝落する青の群れと [BOOTH](https://booth.pm/ja/items/5773359)
+- 地獄かもしれない [BOOTH](https://booth.pm/ja/items/3625436)
 - 獣神人
-- 紅の檻 (https://scenarch.com/scenarios/147)
-- メモリアルセンコ (https://www.pixiv.net/novel/show.php?id=10367261)
-- みせないで (https://www.pixiv.net/novel/show.php?id=14548462)
-- 七色の血 (https://booth.pm/ja/items/4011812)
+- 紅の檻 [scenarch](https://scenarch.com/scenarios/147)
+- メモリアルセンコ [pixiv](https://www.pixiv.net/novel/show.php?id=10367261)
+- みせないで [pixiv](https://www.pixiv.net/novel/show.php?id=14548462)
+- 七色の血 [BOOTH](https://booth.pm/ja/items/4011812)
 - 穏やかなる炎、ナナカマド
 - 熱病
-- オレンジの片割れ (https://booth.pm/ja/items/2479765)
-- レイ (https://booth.pm/ja/items/2020369)
-- See You Again (https://www.pixiv.net/novel/show.php?id=10396713)
-- 雪懇 (https://www.pixiv.net/novel/show.php?id=16575863)
+- オレンジの片割れ [BOOTH](https://booth.pm/ja/items/2479765)
+- レイ [BOOTH](https://booth.pm/ja/items/2020369)
+- See You Again [pixiv](https://www.pixiv.net/novel/show.php?id=10396713)
+- 雪懇 [pixiv](https://www.pixiv.net/novel/show.php?id=16575863)
 - 死生
 - 時
-- 灯路帰譚 (https://www.pixiv.net/novel/show.php?id=16922246)
-- 終体験 (https://booth.pm/ja/items/3625129)
-- Qの揺籃 (https://booth.pm/ja/items/5790909)
+- 灯路帰譚 [pixiv](https://www.pixiv.net/novel/show.php?id=16922246)
+- 終体験 [BOOTH](https://booth.pm/ja/items/3625129)
+- Qの揺籃 [BOOTH](https://booth.pm/ja/items/5790909)
 
 ## ハウスルール
 
