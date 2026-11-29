@@ -26,15 +26,28 @@ translations: none
 - 暗夜に一灯 (https://booth.pm/ja/items/2466109)
 - 誰がロックを殺すのか (https://www.pixiv.net/novel/show.php?id=11186717)
 - ドロップアウトディスパイア (https://booth.pm/ja/items/1907819)
-- エンディング
-- 豪華客船の奇蹟
+- Ending (https://booth.pm/ja/items/3988537)
+- Holidayʼs Midnight (https://booth.pm/ja/items/4942032)
+- 豪華客船の奇蹟 (https://booth.pm/ja/items/2742178)
 - はじめましてをもう一度～大正古今奇譚～
 - 剝落する青の群れと (https://booth.pm/ja/items/5773359)
-- Qの揺籃 (https://booth.pm/ja/items/5790909)
 - 地獄かもしれない (https://booth.pm/ja/items/3625436)
+- 獣神人
+- 紅の檻 (https://scenarch.com/scenarios/147)
+- メモリアルセンコ (https://www.pixiv.net/novel/show.php?id=10367261)
+- みせないで (https://www.pixiv.net/novel/show.php?id=14548462)
+- 七色の血 (https://booth.pm/ja/items/4011812)
+- 穏やかなる炎、ナナカマド
+- 熱病
+- オレンジの片割れ (https://booth.pm/ja/items/2479765)
+- レイ (https://booth.pm/ja/items/2020369)
+- See You Again (https://www.pixiv.net/novel/show.php?id=10396713)
+- 雪懇 (https://www.pixiv.net/novel/show.php?id=16575863)
 - 死生
 - 時
-- 熱病
+- 灯路帰譚 (https://www.pixiv.net/novel/show.php?id=16922246)
+- 終体験 (https://booth.pm/ja/items/3625129)
+- Qの揺籃 (https://booth.pm/ja/items/5790909)
 
 ### スタイル
 
