@@ -29,7 +29,7 @@ TRPGプレイヤー(CoC7版中心)アンジュのプロフィールです。
 
 ## 準備済みシナリオ
 
-- コーヒー一杯分の恐怖 [BOOTH](https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html)
+- コーヒー一杯分の恐怖 [kadokawa](https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html)
 - ある夏の記憶
 - 愛は落ちてない [BOOTH](https://yesknow.booth.pm/items/3503974)
 - 赤い窓 [KADOKAWA](https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html)
