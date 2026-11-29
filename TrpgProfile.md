@@ -3,30 +3,38 @@ lang: ja
 translations: none
 ---
 
-# アンジュ
-
-TRPGプレイヤープロフィール
-
----
-
-## プレイスタイル
+# プレイスタイル
 
 - ボイスセッション, Ccofolia + Discord
 - 平日 21-24時、土日祝 13-24時 (最大8時間)
 - [**注意**] キャラクター画像や背景画像に生成AIを用いることがあります。事前にお知らせ頂ければ対応検討可能です。
 - [**お願い**] クラシックスタイルのセッションでは、思い入れのあるキャラクターの使用を避けたいので、事前にお知らせ下さい。
 
-## 所持ルールブック
+# 所持ルールブック
 
 新クトゥルフ神話TRPG, エモクロアTRPG(web版), ソードワールドTRPG(第一巻)
 
----
-
-## ゲームマスター
+# ゲームマスター
 
 ### 準備済みシナリオ
 
+- コーヒー一杯分の恐怖
+- ある夏の記憶
+- 愛は落ちてない (https://yesknow.booth.pm/items/3503974)
+- 赤い窓 (https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html)
+- 雨降り森の胡蝶蘭 (https://booth.pm/ja/items/2762320)
+- 暗夜に一灯 (https://booth.pm/ja/items/2466109)
+- 誰がロックを殺すのか (https://www.pixiv.net/novel/show.php?id=11186717)
+- ドロップアウトディスパイア (https://booth.pm/ja/items/1907819)
+- エンディング
+- 豪華客船の奇蹟
+- はじめましてをもう一度～大正古今奇譚～
+- 剝落する青の群れと (https://booth.pm/ja/items/5773359)
 - Qの揺籃 (https://booth.pm/ja/items/5790909)
+- 地獄かもしれない (https://booth.pm/ja/items/3625436)
+- 死生
+- 時
+- 熱病
 
 ### スタイル
 
