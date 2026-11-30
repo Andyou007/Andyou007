@@ -29,36 +29,39 @@ TRPGプレイヤー(CoC7版中心)アンジュのプロフィールです。
 
 ## 準備済みシナリオ
 
-- コーヒー一杯分の恐怖 [kadokawa](https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html)
-- ある夏の記憶
-- 愛は落ちてない [BOOTH](https://yesknow.booth.pm/items/3503974)
-- 赤い窓 [KADOKAWA](https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html)
-- 雨降り森の胡蝶蘭 [BOOTH](https://booth.pm/ja/items/2762320)
-- 暗夜に一灯 [BOOTH](https://booth.pm/ja/items/2466109)
-- 誰がロックを殺すのか [pixiv](https://www.pixiv.net/novel/show.php?id=11186717)
-- ドロップアウトディスパイア [BOOTH](https://booth.pm/ja/items/1907819)
-- Ending [BOOTH](https://booth.pm/ja/items/3988537)
-- Holidayʼs Midnight [BOOTH](https://booth.pm/ja/items/4942032)
-- 豪華客船の奇蹟 [BOOTH](https://booth.pm/ja/items/2742178)
-- はじめましてをもう一度～大正古今奇譚～ [BOOTH](https://booth.pm/ja/items/2858576)
-- 剝落する青の群れと [BOOTH](https://booth.pm/ja/items/5773359)
-- 地獄かもしれない [BOOTH](https://booth.pm/ja/items/3625436)
-- 獣神人
-- 紅の檻 [scenarch](https://scenarch.com/scenarios/147)
-- メモリアルセンコ [pixiv](https://www.pixiv.net/novel/show.php?id=10367261)
-- みせないで [pixiv](https://www.pixiv.net/novel/show.php?id=14548462)
-- 七色の血 [BOOTH](https://booth.pm/ja/items/4011812)
-- 穏やかなる炎、ナナカマド
-- 熱病
-- オレンジの片割れ [BOOTH](https://booth.pm/ja/items/2479765)
-- レイ [BOOTH](https://booth.pm/ja/items/2020369)
-- See You Again [pixiv](https://www.pixiv.net/novel/show.php?id=10396713)
-- 雪懇 [pixiv](https://www.pixiv.net/novel/show.php?id=16575863)
-- 死生
-- 時
-- 灯路帰譚 [pixiv](https://www.pixiv.net/novel/show.php?id=16922246)
-- 終体験 [BOOTH](https://booth.pm/ja/items/3625129)
-- Qの揺籃 [BOOTH](https://booth.pm/ja/items/5790909)
+| シナリオ名 | リンク | PL人数 | 所要時間 | ジャンル | 導入 |
+|-|-|-|-|-|-|
+| コーヒー一杯分の恐怖 | [KADOKAWA](https://product.kadokawa.co.jp/cthulhu/scenario/entry-537993.html) | 2~4 | 1時間 | クラシックホラー | コーヒー屋を訪れた探索者は、異変に巻き込まれる。 |
+| ある夏の記憶 | - | 1 | 30~45分 | エモーショナル | 探索者は海辺の街で、子供を探す女性と出会う。 |
+| 愛は落ちてない | [BOOTH](https://yesknow.booth.pm/items/3503974) | 1~2 | 4時間 | R18コメディ | 探索者一行は、友人の依頼で新興宗教の集会へ潜入する。 |
+| 赤い窓 | [KADOKAWA](https://product.kadokawa.co.jp/cthulhu/scenario/entry-640737.html) | 1人 | 1~2時間 | クラシックホラー | 探索者は梅雨の路上で、ある家の窓を見上げる女性に出会う。 |
+| 雨降り森の胡蝶蘭 | [BOOTH](https://booth.pm/ja/items/2762320) | 1 | 2時間 | ライトなサスペンス | 探索者は、行方不明のKPCを探して隣町の山中を訪れる。 |
+| 暗夜に一灯 | [BOOTH](https://booth.pm/ja/items/2466109) | 2 | 3~5時間 | エモーショナルホラー | 各探索者は、オカルティックな噂のある廃墟の村を訪れる。 |
+| 誰がロックを殺すのか | [pixiv](https://www.pixiv.net/novel/show.php?id=11186717) | 4 | 6~8時間 | サスペンス | ロックバンドを組む探索者たち4人組は、夏フェスへの参加が決まり、練習にいそしんでいた。 |
+| ドロップアウトディスパイア | [BOOTH](https://booth.pm/ja/items/1907819) | 2 | 3~5時間 | サスペンス | 被害者に遺書を書かせる、風変わりな殺し屋を営む探索者たち2人組は、ある依頼を受ける。 |
+| Ending | [BOOTH](https://booth.pm/ja/items/3988537) | 1 | 3時間 | 倫理 | 探索者は、高校2年生のカウンセリングを担当する。 |
+| Holidayʼs Midnight | [BOOTH](https://booth.pm/ja/items/4942032) | 1 | 1時間 | ヒーリングエモーショナル | 探索者とKPCは、ある夜、どちらかの自宅でゆっくり過ごすことに決めた。 |
+| 豪華客船の奇蹟 | [BOOTH](https://booth.pm/ja/items/2742178) | 3~4 | 4~5 | ガスライト | 各探索者は、イングランド発アメリカ行きの豪華客船の旅に出る。 |
+| はじめましてをもう一度～大正古今奇譚～ | [BOOTH](https://booth.pm/ja/items/2858576) | 1 | 4~5 | エモーショナル | 探索者は、住んでいる街の夜の路を歩いている。 |
+| 剝落する青の群れと | [BOOTH](https://booth.pm/ja/items/5773359) | 1 | 3時間 | エモーショナル | 探索者は、ある日友人である「薄羽 譲(うすばね ゆずり)」の訃報を受け取る。 |
+| 地獄かもしれない | [BOOTH](https://booth.pm/ja/items/3625436) | 1 | 3~4時間 | エモーショナル | 探索者は、経緯は思い出せないが、平屋建ての日本家屋に住んでいた。 |
+| 獣神人 | - | 1~2人 | 1時間 | アドベンチャー | 探索者は、一週間後の金曜夜の芸術祭への参加を検討している。 |
+| 紅の檻 | [scenarch](https://scenarch.com/scenarios/147) | 1 | 1~2時間 | エモーショナル | 探索者は、夕暮れ時の家路を歩いている。 |
+| メモリアルセンコ | [pixiv](https://www.pixiv.net/novel/show.php?id=10367261) | 2~3人 | 3~4時間 | サスペンスホラー | 各探索者は、リゾート地「能鎮島」を訪れる。 |
+| みせないで | [pixiv](https://www.pixiv.net/novel/show.php?id=14548462) | 1人 | 2~3時間 | ホラー | 探索者は、通っている小学校の同級生、「夢野 真奈美(ゆめの まなみ)」と仲が良い。 |
+| 七色の血 | [BOOTH](https://booth.pm/ja/items/4011812) | 2~3人 | 3~5時間 | アドベンチャー | 各探索者は、有名女性画家、画楼 侠子(がろう きょうこ)の美術展を訪れる。 |
+| 穏やかなる炎、ナナカマド | - | 1~2人、または1人+KPCなど | 1時間 | エモーショナル | 探索者は、ここ数年来、カフェ「カロール・シレンス」に通う常連だ。 |
+| 熱病 | - | 1 | 3~5時間 | 恋愛 | 探索者の余命は残り3日だ。探索者は自身の兄弟または姉妹KPCに恋をしている。 |
+| オレンジの片割れ | [BOOTH](https://booth.pm/ja/items/2479765) | 2 | ~5時間 | エモーショナル |  |
+| レイ | [BOOTH](https://booth.pm/ja/items/2020369) | 2~3 | 3~4時間 | ホラー |  |
+| See You Again | [pixiv](https://www.pixiv.net/novel/show.php?id=10396713) | 2~3 | 3~5時間 | ホラーサスペンス |  |
+| 雪懇 | [pixiv](https://www.pixiv.net/novel/show.php?id=16575863) | 1 | 3~4時間 | エモーショナル | 探索者は、旅行先の雪国で、吹雪に遭う。 |
+| 死生 | - | 1人 | 2~5時間 | エモーショナル | 探索者は通学(勤)途中、中学以来の同級生に声を掛けられる。 |
+| 時 | - | 1人 | 1時間 | アドベンチャー | 探索者は、NPCと共に、電車に乗っている。 |
+| 灯路帰譚 | [pixiv](https://www.pixiv.net/novel/show.php?id=16922246) | 1 | 2~3時間 | エモーショナル | 探索者は、雨上がりの街を、KPCとの待ち合わせ場所へ向かう。 |
+| 終体験 | [BOOTH](https://booth.pm/ja/items/3625129) | 1 | 1時間 | エモーショナル | 探索者は、なにがしかの用事のため、外を歩いている。 |
+| Qの揺籃 | [BOOTH](https://booth.pm/ja/items/5790909) | 1~2 | 4時間 | サスペンス | 連続行方不明事件の噂で騒がしい街を、探索者は歩いていた。 |
+| 無価値で無意味 | [TALTO](https://talto.cc/projects/AINt7DZh0-GmOoONY7x9Y) | 1 | 3~4時間 | 哲学 |  |
 
 ## ハウスルール
 
