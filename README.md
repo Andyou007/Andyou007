@@ -17,8 +17,7 @@
 
 [![animagram](https://img.shields.io/badge/animagram-5B2F91?logo=github&logoColor=white)](https://github.com/animagram-jp)
 
-- Owner of an organization animagram.
-- Owner of OSS: 5 repos in github.com, 3 crates in crates.io.
+Owner of animagram organization, maintaining 4 public OSS repositories in github.com (includes 3 libraries).
 
 ## Stacks
 
